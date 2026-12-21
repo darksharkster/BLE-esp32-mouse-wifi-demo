@@ -20,7 +20,7 @@
 
 // ---------------- Config ----------------
 static const char*    WIFI_SSID   = "kbella";
-static const char*    WIFI_PASS   = "snatch1234";
+static const char*    WIFI_PASS   = "clean120";
 static const char*    SERVER_HOST = "home";      // resolved as home.local (queryHost adds .local)
 static const uint16_t SERVER_PORT = 4321;
 // Match the stand firmware, which runs with WiFi power save off. This is the setting that
