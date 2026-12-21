@@ -19,7 +19,7 @@
 #include <esp_mac.h>
 
 // ---------------- Config ----------------
-static const char*    WIFI_SSID   = "kbella";
+static const char*    WIFI_SSID   = "Kbella";
 static const char*    WIFI_PASS   = "clean120";
 static const char*    SERVER_HOST = "home";      // resolved as home.local (queryHost adds .local)
 static const uint16_t SERVER_PORT = 4321;
