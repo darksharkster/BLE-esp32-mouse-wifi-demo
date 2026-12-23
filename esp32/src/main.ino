@@ -258,7 +258,9 @@ static void sendMouse(const BleEvt& e, uint32_t now) {
 // ---------------- Arduino ----------------
 void setup() {
   Serial.begin(115200);
+  #if ARDUINO_USB_CDC_ON_BOOT
   Serial.setTxTimeoutMs(0);     // never let an unread USB CDC port stall the loop
+  #endif
   delay(1000);
 
   uint8_t mac[6];
