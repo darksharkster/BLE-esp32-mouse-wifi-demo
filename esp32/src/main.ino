@@ -140,6 +140,7 @@ static void bleTask(void*) {
   pinMode(PAIR_BUTTON_PIN, INPUT_PULLUP);
   prefs.begin("mouse", false);
   if (prefs.isKey("addr")) savedAddr = prefs.getString("addr", "").c_str();
+  if (savedAddr.empty()) pairingMode = true;
 
   NimBLEDevice::init("ESP32S3-Host");
   NimBLEDevice::setSecurityAuth(true, false, true);
